@@ -1,0 +1,45 @@
+﻿<Window x:Class="TicTacToe.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Настройки символов" Height="344" Width="400"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Кастомизация символов"
+                   FontSize="20" FontWeight="Bold" HorizontalAlignment="Center"
+                   Margin="0,0,0,20"/>
+
+        <StackPanel Grid.Row="1" Margin="0,0,0,15">
+            <TextBlock Text="Символ для игрока X:" Margin="0,0,0,5"/>
+            <TextBox x:Name="SymbolXTextBox" Text="X" FontSize="24"
+                     HorizontalContentAlignment="Center" Height="40"
+                     MaxLength="3"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Margin="0,0,0,15">
+            <TextBlock Text="Символ для игрока O:" Margin="0,0,0,5"/>
+            <TextBox x:Name="SymbolOTextBox" Text="O" FontSize="24"
+                     HorizontalContentAlignment="Center" Height="40"
+                     MaxLength="3"/>
+        </StackPanel>
+
+        <TextBlock Grid.Row="3" Text="Пример: ☺, ★, ▲, ●, ♥, ♠, ♣, ☼"
+                   Foreground="Gray" FontStyle="Italic"
+                   VerticalAlignment="Bottom" HorizontalAlignment="Center"/>
+
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button x:Name="SaveButton" Content="Сохранить" Click="Save_Click"
+                    Width="120" Height="40" Margin="5" Background="#4CAF50"
+                    Foreground="White" FontWeight="Bold"/>
+            <Button Content="Отмена" Click="Cancel_Click"
+                    Width="120" Height="40" Margin="5"/>
+        </StackPanel>
+    </Grid>
+</Window>
